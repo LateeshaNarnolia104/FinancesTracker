@@ -24,8 +24,8 @@ html,body{
 
 form{
 
-    width: 30%;
-    height: 50%;
+    width: 70vh;
+    height: 60vh;
     display: flex;
     justify-content:space-evenly;
     padding: 1rem;
@@ -87,7 +87,6 @@ font-size:clamp(.9rem,2vw , 1.2rem);
 
 
 form .inputs button{
-
     width: 90%;
     height: 2.2rem;
     border-radius: .3rem;
